@@ -1,0 +1,1 @@
+print("Squad 95")
